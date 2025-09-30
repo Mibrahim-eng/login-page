@@ -1,0 +1,76 @@
+body{
+    background-color: #24353F;
+    height: 80vh;
+}
+.container h1{
+    color: #17A2B8;
+}
+.container a{
+    text-decoration: none;
+    color: white;
+}
+.container .form a:hover {
+text-decoration: underline;
+}
+.content h1{
+    font-size: 40px;
+}
+.container h4{
+        color: white;
+        font-size: 16px;
+        line-height: 24px;
+        font-weight: 400;
+
+}
+.container button{
+   background-color: #24353F;
+   color:  #17A2B8;
+}
+.form-control{
+    background-color: transparent !important;
+    color: #fff !important;
+}
+.form-control:focus{
+           background-color: #24353F;
+box-shadow: none;
+}
+.form-control::placeholder{
+    color: #B6B6B6;
+  
+}
+.content{
+        box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}
+.nav{
+            box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}
+.nav a{
+font-size: 20px;
+line-height: 30px;
+font-weight: 400;
+
+}
+.nav .btn{
+    border-color: #FFC107;
+}
+.nav .btn-info{
+        color: #B6B6B6 !important;
+
+}
+.nav .btn:hover{
+        background-color:#FFC107;
+border-color:#FFC107;
+color:white !important;
+}
+.w-content {
+                box-shadow: -5px 2px 54px -9px rgba(0, 0, 0, 1);
+
+}
+.w-content h2{
+    color: #17A2B8;
+    font-size: 40px;
+    line-height: 48px;
+    font-weight: 500;
+}
